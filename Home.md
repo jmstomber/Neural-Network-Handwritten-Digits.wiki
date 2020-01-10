@@ -1,6 +1,6 @@
 Welcome to the Neural-Network-Handwritten-Digits wiki!
 
-This project was a learning exercise guided by Tariq Rashid's text "Make Your Own Neural Network"
+This project was a learning exercise guided by Tariq Rashid's text "Make Your Own Neural Network."
 
 Here is a link to original MNIST dataset of handwritten digits: http://yann.lecun.com/exdb/mnist/
 
